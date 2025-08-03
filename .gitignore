@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Environment
+env/
+venv/
+.langchain/
+resources/vectorstore/
